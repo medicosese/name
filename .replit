@@ -4,6 +4,7 @@ expertMode = true
 
 [nix]
 channel = "stable-25_05"
+packages = ["curl", "file", "openjdk", "unzip"]
 
 [workflows]
 runButton = "Project"
@@ -15,10 +16,10 @@ author = "agent"
 
 [[workflows.workflow.tasks]]
 task = "workflow.run"
-args = "Config Debugger Web Interface"
+args = "Cybersecurity Analysis Suite"
 
 [[workflows.workflow]]
-name = "Config Debugger Web Interface"
+name = "Cybersecurity Analysis Suite"
 author = "agent"
 
 [[workflows.workflow.tasks]]
@@ -32,10 +33,6 @@ outputType = "webview"
 [[ports]]
 localPort = 5000
 externalPort = 80
-
-[[ports]]
-localPort = 8000
-externalPort = 8000
 
 [[ports]]
 localPort = 8080
